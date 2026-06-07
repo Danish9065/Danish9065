@@ -2,66 +2,79 @@
   <img src="./assets/profile-terminal.svg" alt="Danish9065 developer banner" width="100%" />
 </p>
 
-# Hey, I am Danish9065
+# Danish9065
 
-I build practical web apps, AI experiments, and developer-friendly tools with a bias for shipping. My recent work sits around React, TypeScript, Python utilities, automation, and clean product interfaces that people can actually use.
+I am learning AI engineering and building practical software while I grow deeper into machine learning, deep learning, Python, and full-stack product development. My focus is simple: understand the fundamentals, build real projects, and keep improving the quality of what I ship.
 
 ```txt
-focus       Full-stack apps, AI workflows, useful automation
-stack       TypeScript, React, Next.js, JavaScript, Python
-shipping    Vercel deployments, polished UIs, small tools with real outcomes
-signal      I turn rough ideas into working products fast
+current     AI engineering, ML fundamentals, deep learning, Python
+building    Web apps, AI-assisted tools, automation, developer utilities
+stack       Python, TypeScript, React, Next.js, JavaScript
+mindset     Learn deeply, build consistently, document clearly
 ```
 
-## What I am building
+## Current Direction
+
+- Learning machine learning workflows: data preparation, model training, evaluation, and iteration.
+- Building toward deep learning fundamentals: neural networks, computer vision, NLP, and practical model use.
+- Practicing Python for AI, automation, data handling, and tool development.
+- Using TypeScript and React to turn ideas into polished, usable interfaces.
+- Improving each project with clearer READMEs, live demos, and better product thinking.
+
+## Projects
 
 | Project | Why it matters | Stack | Links |
 | --- | --- | --- | --- |
 | `flat_expense_calculator` | Splits shared flat expenses with a live, usable interface. | TypeScript | [Repo](https://github.com/Danish9065/flat_expense_calculator) / [Live](https://flat-expense-calculator.vercel.app) |
-| `Portfolio_website` | Personal portfolio frontend with room for a fresh deployment link. | TypeScript | [Repo](https://github.com/Danish9065/Portfolio_website) |
-| `YouTube-Subtitle-Encoder` | Converts YouTube video and playlist subtitles into PDF transcripts. | Python | [Repo](https://github.com/Danish9065/YouTube-Subtitle-Encoder) |
-| `Doctor_Ai` | AI-driven health/product experiment. | TypeScript | [Repo](https://github.com/Danish9065/Doctor_Ai) |
+| `YouTube-Subtitle-Encoder` | Converts YouTube video and playlist subtitles into PDF transcripts; a useful Python automation tool. | Python | [Repo](https://github.com/Danish9065/YouTube-Subtitle-Encoder) |
+| `Doctor_Ai` | AI-focused health/product experiment and a place to practice applied AI workflows. | TypeScript | [Repo](https://github.com/Danish9065/Doctor_Ai) |
 | `Doctor_website` | Healthcare-focused frontend experience. | TypeScript | [Repo](https://github.com/Danish9065/Doctor_website) |
+| `Portfolio_website` | Personal portfolio frontend with room for a fresh deployment link. | TypeScript | [Repo](https://github.com/Danish9065/Portfolio_website) |
 | `clothing_website` | E-commerce style frontend build. | TypeScript | [Repo](https://github.com/Danish9065/clothing_website) |
 | `codevault` | JavaScript experiments and reusable snippets. | JavaScript | [Repo](https://github.com/Danish9065/codevault) |
 | `Skintone` | JavaScript-based product/UI experiment. | JavaScript | [Repo](https://github.com/Danish9065/Skintone) |
 
-## Toolbox
+## Technical Stack
 
 <p>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Python" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
   <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Python" />
   <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316" alt="Git" />
 </p>
 
-## Developer mode
+## Engineering Principles
 
-- I like building from a real user problem, not from a template.
-- I care about interfaces that are fast to understand and pleasant to use.
-- I am exploring AI-assisted products, workflow automation, and practical Python tools.
-- I keep projects public so other developers can read the code, remix ideas, and see progress.
+- Build from real problems, then improve the implementation step by step.
+- Keep projects readable for other developers: clear structure, clear naming, clear documentation.
+- Learn the theory, but prove it through working code.
+- Treat UI quality, performance, and maintainability as part of the product.
 
-## GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Danish9065&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Danish9065 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danish9065&layout=compact&theme=tokyonight&hide_border=true" alt="Danish9065 top languages" />
-</p>
-
-## Open tabs
+## GitHub Snapshot
 
 ```txt
-learning     stronger full-stack architecture
-improving    project READMEs, repo topics, and live demos
-next         more polished apps with clear problem statements
+public repos      9
+main languages    TypeScript, JavaScript, Python
+strongest signal  Learning AI engineering while shipping usable projects
+current goal      Build better AI/ML projects with professional documentation
+```
+
+## Learning Roadmap
+
+```txt
+now        Python for AI, ML basics, data preprocessing, model evaluation
+next       Deep learning, neural networks, NLP, computer vision
+building   AI-powered apps, automation tools, clean frontend experiences
+improving  README quality, repo topics, deployment links, project demos
 ```
 
 ## Connect
 
-The best place to follow the work is right here on GitHub:
+Follow the work here:
 
 [github.com/Danish9065](https://github.com/Danish9065)
