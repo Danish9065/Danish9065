@@ -1,0 +1,65 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Danish9065 GitHub activity panel</title>
+  <desc id="desc">Animated repository activity summary showing repositories, languages, learning track, and shipping focus.</desc>
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#102235"/>
+      <stop offset="1" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.48" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: Inter, Arial, sans-serif; }
+      .pulse-a { animation: pulse 1.8s ease-in-out infinite; }
+      .pulse-b { animation: pulse 1.8s ease-in-out 0.35s infinite; }
+      .pulse-c { animation: pulse 1.8s ease-in-out 0.7s infinite; }
+      .float { animation: float 4s ease-in-out infinite; }
+      .scan { animation: scan 5s linear infinite; }
+      @keyframes pulse { 0%, 100% { opacity: .38; } 50% { opacity: 1; } }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes scan { 0% { transform: translateX(-260px); opacity: 0; } 15% { opacity: .85; } 85% { opacity: .85; } 100% { transform: translateX(1020px); opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="26" fill="url(#panelBg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="25" stroke="#334155" opacity="0.9"/>
+  <path d="M80 82H1120" stroke="url(#accent)" stroke-width="3"/>
+  <rect class="scan" x="80" y="78" width="220" height="11" rx="5.5" fill="url(#accent)" opacity="0.75"/>
+
+  <text x="80" y="56" class="sans" fill="#F8FAFC" font-size="34" font-weight="800">Repository Activity</text>
+  <text x="825" y="56" class="mono" fill="#94A3B8" font-size="18">local SVG, no broken stat cards</text>
+
+  <g class="float">
+    <rect x="80" y="116" width="300" height="128" rx="18" fill="#0F172A" stroke="#1E293B"/>
+    <text x="110" y="156" class="mono" fill="#94A3B8" font-size="18">public repos</text>
+    <text x="110" y="211" class="sans" fill="#F8FAFC" font-size="58" font-weight="900">9</text>
+  </g>
+
+  <g>
+    <rect x="450" y="116" width="300" height="128" rx="18" fill="#0F172A" stroke="#1E293B"/>
+    <text x="480" y="156" class="mono" fill="#94A3B8" font-size="18">main stack</text>
+    <text x="480" y="196" class="sans" fill="#F8FAFC" font-size="28" font-weight="800">Python + TS</text>
+    <text x="480" y="226" class="sans" fill="#60A5FA" font-size="24" font-weight="800">React / Next.js</text>
+  </g>
+
+  <g class="float" style="animation-delay:.35s">
+    <rect x="820" y="116" width="300" height="128" rx="18" fill="#0F172A" stroke="#1E293B"/>
+    <text x="850" y="156" class="mono" fill="#94A3B8" font-size="18">learning track</text>
+    <text x="850" y="196" class="sans" fill="#F8FAFC" font-size="28" font-weight="800">AI / ML / DL</text>
+    <text x="850" y="226" class="sans" fill="#2DD4BF" font-size="24" font-weight="800">Projects + Demos</text>
+  </g>
+
+  <g transform="translate(84 282)">
+    <circle class="pulse-a" cx="0" cy="0" r="7" fill="#38BDF8"/>
+    <text x="22" y="7" class="mono" fill="#CBD5E1" font-size="19">building useful projects</text>
+    <circle class="pulse-b" cx="356" cy="0" r="7" fill="#2DD4BF"/>
+    <text x="378" y="7" class="mono" fill="#CBD5E1" font-size="19">learning AI fundamentals</text>
+    <circle class="pulse-c" cx="738" cy="0" r="7" fill="#F59E0B"/>
+    <text x="760" y="7" class="mono" fill="#CBD5E1" font-size="19">improving docs</text>
+  </g>
+</svg>
